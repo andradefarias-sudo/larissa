@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currículo | Larissa Beatriz</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .pagina {
+            width: 794px;
+            margin: 30px auto 40px;
+            background: white;
+            display: flex;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+            min-height: 1123px;
+        }
+
+        .barra {
+            width: 22px;
+            background: #e9c25f;
+            flex-shrink: 0;
+        }
+
+        .conteudo {
+            flex: 1;
+            padding: 42px 48px 50px 40px;
+        }
+
+        .topo {
+            display: flex;
+            gap: 30px;
+            margin-bottom: 36px;
+        }
+
+        .foto {
+            width: 135px;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 20px;
+            border: 3px solid #e9c25f;
+            flex-shrink: 0;
+        }
+
+        .dados {
+            padding-top: 8px;
+        }
+
+        .nome {
+            font-size: 28px;
+            font-weight: 700;
+            color: #2d3748;
+            line-height: 1.2;
+            margin-bottom: 6px;
+        }
+
+        .subtitulo {
+            font-size: 15px;
+            color: #4a5568;
+            margin-bottom: 22px;
+        }
+
+        .contato-titulo {
+            font-size: 13px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            color: #e9c25f;
+            text-transform: uppercase;
+            margin-bottom: 8px;
+        }
+
+        .contato-linha {
+            font-size: 14.5px;
+            color: #2d3748;
+            margin-bottom: 4px;
+        }
+
+        .secao {
+            margin-bottom: 28px;
+        }
+
+        .titulo-secao {
+            font-size: 17px;
+            font-weight: 700;
+            color: #2d3748;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+
+        .titulo-secao span {
+            font-weight: 600;
+            color: #e9c25f;
+            font-size: 15px;
+            text-transform: none;
+            margin-left: 4px;
+        }
+
+        .texto {
+            font-size: 15px;
+            line-height: 1.55;
+            color: #2d3748;
+            text-align: justify;
+        }
+
+        .habilidades {
+            display: flex;
+            gap: 14px;
+        }
+
+        .linha {
+            width: 4px;
+            background: #e9c25f;
+            border-radius: 2px;
+            flex-shrink: 0;
+        }
+
+        .experiencia-cargo {
+            font-weight: 600;
+            font-size: 15px;
+            margin-bottom: 6px;
+            color: #2d3748;
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="header-inner">
+            <div class="logo">Larissa <span>Beatriz</span></div>
+            <nav class="nav">
+                <a href="index.html">Início</a>
+                <a href="curriculo.html" class="ativo">Currículo</a>
+                <a href="entrevista.html">Entrevista</a>
+                <a href="formularios.html">Formulários</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="pagina">
+        <div class="barra"></div>
+
+        <div class="conteudo">
+            <div class="topo">
+                <img src="foto_larissa.png" alt="Larissa Beatriz" class="foto">
+
+                <div class="dados">
+                    <h1 class="nome">Larissa Beatriz Natalicchio Cristofano</h1>
+                    <p class="subtitulo">Estudante colegial técnico em informática</p>
+
+                    <div class="contato-titulo">CONTATO</div>
+                    <p class="contato-linha">Telefone: (11) 93413-4340</p>
+                    <p class="contato-linha">E-mail: laribeatriz011@gmail.com</p>
+                    <p class="contato-linha">Endereço: Rua Caraíbas 285.</p>
+                </div>
+            </div>
+
+            <div class="secao">
+                <h2 class="titulo-secao">OBJETIVO: JOVEM APRENDIZ</h2>
+                <p class="texto">
+                    Busco uma oportunidade como jovem aprendiz para adquirir novos conhecimentos, 
+                    desenvolver minhas habilidades profissionais e ganhar experiências no mercado de trabalho.
+                </p>
+            </div>
+
+            <div class="secao">
+                <h2 class="titulo-secao">FORMAÇÃO: <span>2026-2028</span></h2>
+                <p class="texto">
+                    Cursando Informática no Instituto Federal de São Paulo (IFSP), com aprendizado 
+                    em tecnologia, informática e desenvolvimento de habilidades técnicas, 
+                    organização e resolução de problemas.
+                </p>
+            </div>
+
+            <div class="secao">
+                <h2 class="titulo-secao">HABILIDADES</h2>
+                <div class="habilidades">
+                    <div class="linha"></div>
+                    <p class="texto">
+                        Conhecimentos em HTML, CSS e Python, desenvolvimento de páginas web, 
+                        lógica de programação, utilização de ferramentas digitais e facilidade 
+                        para aprender novas tecnologias.
+                    </p>
+                </div>
+            </div>
+
+            <div class="secao">
+                <h2 class="titulo-secao">EXPERIÊNCIAS: DESENVOLVIMENTO INFANTIL</h2>
+                <p class="experiencia-cargo">Cuidadora Infantil | Assistência infantil</p>
+                <p class="texto">
+                    Acompanhamento infantil com foco no desenvolvimento, auxílio nas atividades 
+                    educativas e incentivo à aprendizagem. Facilidade para explicar conteúdos, 
+                    ensinar por meio de atividades lúdicas e estimular a criatividade, 
+                    a comunicação e o raciocínio lógico das crianças.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>© 2026 Larissa Beatriz Natalicchio Cristofano • Projeto de Desenvolvimento Web – IFSP</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,243 @@
+/* ===== RESET E BASE ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --cor-principal: #e9c25f;
+    --cor-principal-escura: #d4a017;
+    --cor-texto: #2d3748;
+    --cor-texto-claro: #4a5568;
+    --cor-fundo: #f0f2f5;
+    --cor-branco: #ffffff;
+    --sombra: 0 4px 20px rgba(0, 0, 0, 0.12);
+    --raio: 12px;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--cor-fundo);
+    color: var(--cor-texto);
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* ===== CABEÇALHO / NAV ===== */
+.header {
+    background: var(--cor-branco);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.header-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 16px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--cor-principal);
+}
+
+.logo span {
+    color: var(--cor-texto);
+    font-weight: 500;
+}
+
+.nav {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.nav a {
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--cor-texto-claro);
+    transition: all 0.2s ease;
+}
+
+.nav a:hover,
+.nav a.ativo {
+    background: var(--cor-principal);
+    color: white;
+}
+
+/* ===== CONTEÚDO PRINCIPAL ===== */
+.main {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 40px 24px 60px;
+}
+
+/* ===== HERO / APRESENTAÇÃO ===== */
+.hero {
+    background: var(--cor-branco);
+    border-radius: var(--raio);
+    box-shadow: var(--sombra);
+    padding: 48px 40px;
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    margin-bottom: 40px;
+    border-left: 6px solid var(--cor-principal);
+}
+
+.hero-foto {
+    width: 160px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 20px;
+    border: 3px solid var(--cor-principal);
+    flex-shrink: 0;
+}
+
+.hero-texto h1 {
+    font-size: 32px;
+    font-weight: 700;
+    color: var(--cor-texto);
+    margin-bottom: 8px;
+    line-height: 1.2;
+}
+
+.hero-texto .subtitulo {
+    font-size: 17px;
+    color: var(--cor-texto-claro);
+    margin-bottom: 20px;
+}
+
+.hero-texto p {
+    font-size: 16px;
+    color: var(--cor-texto);
+    max-width: 520px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 22px;
+    padding: 12px 24px;
+    background: var(--cor-principal);
+    color: white;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 15px;
+    transition: background 0.2s ease;
+}
+
+.btn:hover {
+    background: var(--cor-principal-escura);
+}
+
+/* ===== CARDS DE SEÇÕES ===== */
+.secoes {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+    margin-bottom: 40px;
+}
+
+.card {
+    background: var(--cor-branco);
+    border-radius: var(--raio);
+    box-shadow: var(--sombra);
+    padding: 28px 24px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    border-top: 4px solid var(--cor-principal);
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 28px rgba(0, 0, 0, 0.15);
+}
+
+.card h2 {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--cor-principal);
+    margin-bottom: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.card p {
+    font-size: 15px;
+    color: var(--cor-texto-claro);
+    margin-bottom: 18px;
+}
+
+.card a {
+    color: var(--cor-principal);
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.card a:hover {
+    text-decoration: underline;
+}
+
+/* ===== RODAPÉ ===== */
+.footer {
+    background: var(--cor-principal);
+    color: white;
+    text-align: center;
+    padding: 24px;
+    font-size: 14px;
+}
+
+.footer a {
+    color: #fff8e0;
+}
+
+/* ===== RESPONSIVO ===== */
+@media (max-width: 768px) {
+    .header-inner {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .nav {
+        justify-content: center;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 32px 24px;
+    }
+
+    .hero-texto p {
+        max-width: 100%;
+    }
+
+    .hero-texto h1 {
+        font-size: 26px;
+    }
+}
+
+@media (max-width: 480px) {
+    .main {
+        padding: 24px 16px 40px;
+    }
+
+    .hero-foto {
+        width: 130px;
+        height: 145px;
+    }
+}

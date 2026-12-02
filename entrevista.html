@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Entrevista | Larissa Beatriz</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .conteudo-pagina {
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.12);
+            padding: 40px;
+            border-left: 6px solid #e9c25f;
+        }
+        .conteudo-pagina h1 {
+            font-size: 26px;
+            color: #e9c25f;
+            margin-bottom: 8px;
+        }
+        .conteudo-pagina .subtitulo {
+            color: #4a5568;
+            margin-bottom: 24px;
+            font-size: 16px;
+        }
+        
+        /* Ficha Informativa da Entrevista */
+        .ficha-entrevista {
+            background: #fcf8ec;
+            border: 1px solid #e9c25f;
+            border-radius: 8px;
+            padding: 20px 24px;
+            margin-bottom: 28px;
+        }
+        .ficha-entrevista h3 {
+            color: #2d3748;
+            font-size: 17px;
+            margin-bottom: 12px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        .ficha-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 10px 20px;
+            font-size: 15px;
+            color: #2d3748;
+        }
+        .ficha-grid strong {
+            color: #4a5568;
+        }
+
+        /* Container do Vídeo do YouTube */
+        .video-container {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            overflow: hidden;
+            border-radius: 12px;
+            margin-bottom: 32px;
+            background: #e2e8f0;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        /* Seções da Transcrição */
+        .transcricao {
+            margin-top: 10px;
+        }
+        .transcricao h2 {
+            font-size: 20px;
+            color: #2d3748;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #e9c25f;
+            padding-bottom: 6px;
+        }
+        .bloco-transcricao {
+            margin-bottom: 24px;
+        }
+        .bloco-transcricao h3 {
+            font-size: 17px;
+            color: #e9c25f;
+            margin-bottom: 8px;
+            font-weight: 700;
+        }
+        .bloco-transcricao p {
+            font-size: 15px;
+            line-height: 1.7;
+            color: #2d3748;
+            text-align: justify;
+            margin-bottom: 10px;
+        }
+        .lista-brincadeiras {
+            margin-left: 20px;
+            margin-bottom: 12px;
+        }
+        .lista-brincadeiras li {
+            font-size: 15px;
+            color: #2d3748;
+            margin-bottom: 6px;
+            line-height: 1.5;
+        }
+        .citacao-final {
+            background: #f8fafc;
+            border-left: 4px solid #e9c25f;
+            padding: 16px 20px;
+            font-style: italic;
+            color: #4a5568;
+            border-radius: 0 8px 8px 0;
+            margin-top: 10px;
+            font-size: 15.5px;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="header-inner">
+            <div class="logo">Larissa <span>Beatriz</span></div>
+            <nav class="nav">
+                <a href="index.html">Início</a>
+                <a href="curriculo.html">Currículo</a>
+                <a href="entrevista.html" class="ativo">Entrevista</a>
+                <a href="formularios.html">Formulários</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="conteudo-pagina">
+            <h1>Entrevista com Pessoa Idosa</h1>
+            <p class="subtitulo">Atividade de registro e valorização da história de vida — IFSP Salto</p>
+
+            <!-- FICHA DA ENTREVISTADA -->
+            <div class="ficha-entrevista">
+                <h3>Dados da Entrevista</h3>
+                <div class="ficha-grid">
+                    <p><strong>Entrevistada:</strong> Laura Rossi</p>
+                    <p><strong>Data de nascimento:</strong> 17/03/1933</p>
+                    <p><strong>Local de nascimento:</strong> Lins (SP)</p>
+                    <p><strong>Entrevistadora:</strong> Larissa</p>
+                    <p><strong>Instituição:</strong> IFSP Salto</p>
+                </div>
+            </div>
+
+            <!-- VÍDEO INCORPORADO DO YOUTUBE -->
+            <div class="video-container">
+                <iframe src="https://www.youtube.com/embed/RvsPCRk08KU" 
+                        title="Entrevista com Laura Rossi" 
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                        allowfullscreen></iframe>
+            </div>
+
+            <!-- TRANSCRIÇÃO / CONTEÚDO DETALHADO -->
+            <div class="transcricao">
+                <h2>Transcrição / Resumo da Entrevista</h2>
+
+                <div class="bloco-transcricao">
+                    <h3>Sobre a Escola</h3>
+                    <p>
+                        Laura completou o ensino primário em escola pública, estudando na Escola Santos Dumont, 
+                        localizada no interior de São Paulo (uma cidade menor que Salto na época).
+                    </p>
+                </div>
+
+                <div class="bloco-transcricao">
+                    <h3>Vida no Trabalho</h3>
+                    <p>
+                        Começou a trabalhar por volta dos 15 anos em casa de família. Mais tarde, foi para a cidade 
+                        de São Paulo e ingressou em uma indústria com carteira assinada (registro), direito a férias 
+                        e folga aos finais de semana. Permaneceu cerca de nove anos na empresa, saindo por volta dos 24 anos.
+                    </p>
+                </div>
+
+                <div class="bloco-transcricao">
+                    <h3>Infância e Brincadeiras</h3>
+                    <p>
+                        Sua infância foi vivida no interior, marcada pela convivência com horta e criação de animais. 
+                        As brincadeiras eram compartilhadas entre meninos e meninas na frente das casas e nas ruas. 
+                        Entre as recordações mais vivas estão:
+                    </p>
+                    <ul class="lista-brincadeiras">
+                        <li><strong>Amarelinha</strong></li>
+                        <li><strong>Peteca:</strong> confeccionada artesanalmente com palha de milho, pena de galinha e pedrinhas para dar peso.</li>
+                        <li><strong>Esconde-esconde:</strong> praticado com a molecada da rua.</li>
+                        <li><strong>Corrida e jogos de pontos:</strong> disputados entre as casas.</li>
+                        <li><strong>Taco:</strong> jogado utilizando lascas de bambu e bola.</li>
+                        <li><strong>Queimada:</strong> com times formados por meninos e meninas.</li>
+                        <li><strong>Pular corda:</strong> acompanhado de musiquinhas infantis.</li>
+                        <li><strong>Bonequinhas:</strong> feitas com espiga de milho.</li>
+                    </ul>
+                    <p>
+                        Aos domingos, o pai costumava levar os filhos em uma carroça puxada a cavalo para o campo 
+                        para colher gabiroba e goiabinha.
+                    </p>
+                </div>
+
+                <div class="bloco-transcricao">
+                    <h3>Memórias que Ficaram</h3>
+                    <p>
+                        Laura recorda-se com carinho e nostalgia de uma brincadeira com sua irmã Leonir (quatro anos mais nova), 
+                        na qual disputavam quem subia mais alto na árvore. Em uma das ocasiões, a irmã caiu e se machucou, 
+                        algo de que Laura se arrependeu profundamente.
+                    </p>
+                    <p>
+                        Entre seus passatempos atuais, ela compartilha que gosta muito de pintar e que frequentemente utiliza a máquina de costura.
+                    </p>
+                </div>
+
+                <div class="bloco-transcricao">
+                    <h3>Mensagem Final</h3>
+                    <div class="citacao-final">
+                        “Espero que as pessoas aproveitem o que fica pra gente. Cada um na sua vida, no seu dia a dia, 
+                        mas que aceite e procure fazer alguma coisa — não dá pra ficar sem fazer nada. Tem jeito de aproveitar 
+                        e passar o tempo. Dependendo de como a gente chega na velhice é delicado, mas se aceitar e aproveitar… bola pra frente.”
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 Larissa Beatriz Natalicchio Cristofano • Projeto de Desenvolvimento Web – IFSP Salto</p>
+    </footer>
+</body>
+</html>

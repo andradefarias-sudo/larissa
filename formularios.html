@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulários | Larissa Beatriz</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .conteudo-pagina {
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.12);
+            padding: 40px;
+            border-left: 6px solid #e9c25f;
+        }
+        .conteudo-pagina h1 {
+            font-size: 26px;
+            color: #e9c25f;
+            margin-bottom: 8px;
+        }
+        .conteudo-pagina .subtitulo {
+            color: #4a5568;
+            margin-bottom: 32px;
+            font-size: 16px;
+        }
+        form {
+            max-width: 520px;
+        }
+        .campo {
+            margin-bottom: 20px;
+        }
+        label {
+            display: block;
+            font-weight: 600;
+            font-size: 14px;
+            color: #2d3748;
+            margin-bottom: 6px;
+        }
+        input[type="text"],
+        input[type="email"],
+        input[type="tel"],
+        input[type="date"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 12px 14px;
+            border: 1.5px solid #cbd5e0;
+            border-radius: 8px;
+            font-size: 15px;
+            font-family: inherit;
+            transition: border-color 0.2s;
+        }
+        input:focus,
+        select:focus,
+        textarea:focus {
+            outline: none;
+            border-color: #e9c25f;
+        }
+        textarea {
+            min-height: 110px;
+            resize: vertical;
+        }
+        .radio-grupo,
+        .checkbox-grupo {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            margin-top: 6px;
+        }
+        .radio-grupo label,
+        .checkbox-grupo label {
+            font-weight: 400;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            cursor: pointer;
+        }
+        button[type="submit"] {
+            background: #e9c25f;
+            color: white;
+            border: none;
+            padding: 13px 28px;
+            border-radius: 8px;
+            font-size: 15px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+        button[type="submit"]:hover {
+            background: #d4a017;
+        }
+        .aviso {
+            background: #fff8e0;
+            border: 1px solid #e9c25f;
+            border-radius: 8px;
+            padding: 16px 20px;
+            font-size: 14px;
+            color: #b8860b;
+            margin-bottom: 28px;
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="header-inner">
+            <div class="logo">Larissa <span>Beatriz</span></div>
+            <nav class="nav">
+                <a href="index.html">Início</a>
+                <a href="curriculo.html">Currículo</a>
+                <a href="entrevista.html">Entrevista</a>
+                <a href="formularios.html" class="ativo">Formulários</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main">
+            <form action="#" method="post">
+                <div class="campo">
+                    <label for="nome">Nome completo</label>
+                    <input type="text" id="nome" name="nome" required placeholder="Digite seu nome">
+                </div>
+
+                <div class="campo">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email" required placeholder="seu@email.com">
+                </div>
+
+                <div class="campo">
+                    <label for="telefone">Telefone</label>
+                    <input type="tel" id="telefone" name="telefone" placeholder="(11) 99999-9999">
+                </div>
+
+                <div class="campo">
+                    <label for="interesse">Área de interesse</label>
+                    <select id="interesse" name="interesse">
+                        <option value="">Selecione...</option>
+                        <option value="jovem-aprendiz">Jovem Aprendiz</option>
+                        <option value="estagio">Estágio</option>
+                        <option value="informatica">Informática / Desenvolvimento</option>
+                        <option value="outro">Outro</option>
+                    </select>
+                </div>
+
+                <div class="campo">
+                    <label>Disponibilidade</label>
+                    <div class="radio-grupo">
+                        <label><input type="radio" name="disponibilidade" value="manha"> Manhã</label>
+                        <label><input type="radio" name="disponibilidade" value="tarde"> Tarde</label>
+                        <label><input type="radio" name="disponibilidade" value="noite"> Noite</label>
+                    </div>
+                </div>
+
+                <div class="campo">
+                    <label>Conhecimentos (marque os que possui)</label>
+                    <div class="checkbox-grupo">
+                        <label><input type="checkbox" name="conhecimentos" value="html"> HTML</label>
+                        <label><input type="checkbox" name="conhecimentos" value="css"> CSS</label>
+                        <label><input type="checkbox" name="conhecimentos" value="python"> Python</label>
+                        <label><input type="checkbox" name="conhecimentos" value="logica"> Lógica de programação</label>
+                    </div>
+                </div>
+
+                <div class="campo">
+                    <label for="mensagem">Mensagem / Observações</label>
+                    <textarea id="mensagem" name="mensagem" placeholder="Escreva aqui..."></textarea>
+                </div>
+
+                <button type="submit">Enviar</button>
+            </form>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 Larissa Beatriz Natalicchio Cristofano • Projeto de Desenvolvimento Web – IFSP</p>
+    </footer>
+</body>
+</html>
